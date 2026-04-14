@@ -1,0 +1,14 @@
+{
+  "codes": [
+    null,
+    "USA.CONTAINERSHIP_PORT_REGION_EAST.W",
+    "USA.CONTAINERSHIP_PORT_REGION_WEST.W",
+    "USA.CONTAINERSHIP_PORT_REGION_GULF.W"
+  ],
+  "descriptions": [
+    null,
+    "USA.Containership port region East",
+    "USA.Containership port region West",
+    "USA.Containership port region Gulf"
+  ]
+}
